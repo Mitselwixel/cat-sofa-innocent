@@ -13,3 +13,9 @@ evidence funnier.
 
 `main.py` (stdlib only) copies the bundled `entry.png`
 (720x720 PNG) to `/output/entry.png`.
+
+![make.fun bounty](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)
+![rank](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/Mitselwixel/cat-sofa-innocent/rank.svg)
+![reward](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/Mitselwixel/cat-sofa-innocent/reward.svg)
+
+Bounty: https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a
